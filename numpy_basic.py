@@ -18,5 +18,3 @@ print(m.sum(axis=0))
 print(m.sum(axis=1)) 
 
 
-import matplotlib
-print(matplotlib.__version__)

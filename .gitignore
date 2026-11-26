@@ -7,3 +7,4 @@ data/
 *.docx
 ~$*
 Untitled-1.txt
+check_env.py
