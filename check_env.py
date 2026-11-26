@@ -15,7 +15,7 @@ print(f"✅ PyTorch 版本：{torch.__version__}")
 x = torch.tensor([1.0, 2.0, 3.0])
 print(f"✅ 张量运算：{x} * 2 = {x * 2}")
 
-# 3. 矩阵乘法（对应你 NumPy 学的 (m,k)@(k,n)）
+# 3. 矩阵乘法
 A = torch.randn(3, 2)
 B = torch.randn(2, 4)
 print(f"✅ 矩阵乘：(3,2) @ (2,4) → {tuple((A @ B).shape)}")
@@ -38,4 +38,4 @@ except ImportError:
     print("   请运行: pip install torchvision -i https://mirrors.aliyun.com/pypi/simple/")
 
 print("=" * 45)
-print("环境检查结束。全部是 ✅ 就可以开始跑任务2 和任务3。")
+print("环境检查结束。全部是 ✅ 则正常")
